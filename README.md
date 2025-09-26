@@ -1,6 +1,6 @@
 # Morningstar Data Grapher
 
-This project contains two command-line utilities for logging and visualizing battery data from a Morningstar EMC-1 device (or compatible Modbus TCP device).
+This project contains two command-line utilities for logging and visualizing battery data from a Morningstar EMC-1 device connected to a morningstar TS-60 charge controller.
 
 ## Architecture
 
@@ -22,10 +22,10 @@ This two-part design allows for continuous, robust data collection without inter
 
 ### Step 1: Start the Data Logger
 
-Run the `log-data` binary, pointing it at your EMC-1's hostname or IP address. It will create a `battery_data.db` file in the current directory and start logging. You should leave this process running in a terminal or as a background service.
+Run the `log-data` binary, pointing it at your EMC-1's hostname or IP address. It will create a `db_file.db` file in the current directory and start logging. You should leave this process running in a terminal or as a background service.
 
 ```sh
-./target/release/log-data --host tristar
+./target/release/log-data --host <host>
 ```
 
 You can see all options with `--help`:
